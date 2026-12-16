@@ -1,0 +1,10 @@
+# Paste your personal Google AI Studio Gemini API Key below.
+# You can get a free API key at: https://aistudio.google.com/
+#
+# Save this file outside the repo as:
+#   Windows: %APPDATA%\FinanceManager\api_key.txt
+#   Linux/macOS: ~/.config/FinanceManager/api_key.txt
+# (Or set the GEMINI_API_KEY / GEMINI_API_KEYS environment variable.)
+# DO NOT commit 'api_key.txt' to Git!
+#
+YOUR_API_KEY_HERE

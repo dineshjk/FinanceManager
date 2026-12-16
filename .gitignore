@@ -1,0 +1,76 @@
+# API Keys and Secrets
+api_key.txt
+credentials.json
+token.json
+service_account.json
+.env
+*.env
+.env.*
+local_settings.json
+!*.template
+
+# AI & Stock Intelligence Reports
+docs/PORTFOLIO_BUY_ADVICE_REPORT.md
+docs/DAILY_PICK_OF_THE_DAY_REPORT.md
+docs/PORTFOLIO_SELL_ADVICE_REPORT.md
+Pick_of_the_day*.md
+Pick_of_the_day*.txt
+
+# Personal Databases and User Data
+data/*
+!data/.gitkeep
+
+# Global database & spreadsheet exclusions
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+
+# Editor & IDE folders
+.vs/
+.vscode/
+*.code-workspace
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.pytest_refactor_tmp/
+_pytest_stk_xls_tmp/
+.ruff_cache/
+
+# Log files and directories
+log/
+*.log
+
+# Private document, statement, backup, and screenshot folders
+BankAccounts/
+Insurances/
+MutualFunds/
+Pension/
+Savings/
+Stocks Statements/
+Backup/
+*.bak
+Backup B S and S/
+Screenshot for CLI/
+aaa.txt
+scratch/
+Pics/
+
+# Test Queries and Scratch Scripts
+test_query*.py
+local_tests/
+
+# Private project records & historical TeX (if present inside repo)
+FinanceManager_Project_Records/
+TeXDoc/
+*.metadata.json

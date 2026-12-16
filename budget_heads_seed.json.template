@@ -1,0 +1,112 @@
+[
+  {
+    "parent": "Salary & Retirement",
+    "type": "INCOME",
+    "children": ["Salary", "Pension", "Consulting & Honorarium"]
+  },
+  {
+    "parent": "Investments & Interest",
+    "type": "INCOME",
+    "children": ["Savings Bank Interest", "Fixed Deposit Interest"]
+  },
+  {
+    "parent": "Other Income",
+    "type": "INCOME",
+    "children": ["Side Income", "Miscellaneous Income"]
+  },
+  {
+    "parent": "Rewards & Miscellaneous",
+    "type": "INCOME",
+    "children": ["Credit Card Cashback", "Reversals & Refunds"]
+  },
+  {
+    "parent": "Inflow Adjustment",
+    "type": "INCOME",
+    "children": ["Cash Deposit (From Hand)"]
+  },
+  {
+    "parent": "Housing & Utilities",
+    "type": "EXPENSE",
+    "children": ["Electricity", "Internet & Broadband", "Mobile & Telephony"]
+  },
+  {
+    "parent": "Household & Living",
+    "type": "EXPENSE",
+    "children": [
+      "Groceries & Daily Needs",
+      "Appliance Maintenance",
+      "Electronics & Appliances",
+      "Furniture & Decor",
+      "Miscellaneous Cash Expenses"
+    ]
+  },
+  {
+    "parent": "Food & Dining",
+    "type": "EXPENSE",
+    "children": ["Food Delivery", "Dining Out"]
+  },
+  {
+    "parent": "Transportation & Auto",
+    "type": "EXPENSE",
+    "children": ["Car Fuel (Petrol/Diesel)", "Car Maintenance", "Travel & Transit"]
+  },
+  {
+    "parent": "Insurance & Protection",
+    "type": "EXPENSE",
+    "children": [
+      "Health Insurance",
+      "Life Insurance - Self",
+      "Life Insurance - Family",
+      "Auto Insurance"
+    ]
+  },
+  {
+    "parent": "Entertainment & Leisure",
+    "type": "EXPENSE",
+    "children": ["Digital Subscriptions", "Books & Education"]
+  },
+  {
+    "parent": "Giving & Charity",
+    "type": "EXPENSE",
+    "children": [
+      "Medical Donations",
+      "Education Charity",
+      "General Charity",
+      "Social Responsibilities & Occasions"
+    ]
+  },
+  {
+    "parent": "Social & Family Obligations",
+    "type": "EXPENSE",
+    "children": [
+      "Festival Blessings & Cash Gifts",
+      "Marriage & Event Gifts",
+      "Family Support"
+    ]
+  },
+  {
+    "parent": "Banking & Finance",
+    "type": "EXPENSE",
+    "children": ["Credit Card Fees", "Bank Charges", "Taxes Paid"]
+  },
+  {
+    "parent": "Shopping & Lifestyle",
+    "type": "EXPENSE",
+    "children": ["Online Shopping", "Personal Care"]
+  },
+  {
+    "parent": "Capital Assets (Big Ticket)",
+    "type": "EXPENSE",
+    "children": ["Property / House", "Car Purchase"]
+  },
+  {
+    "parent": "General & Uncategorized",
+    "type": "EXPENSE",
+    "children": ["Historical CC Payment", "Uncategorized Expense"]
+  },
+  {
+    "parent": "Outflow Adjustment",
+    "type": "EXPENSE",
+    "children": ["Cash Withdrawal (To Hand)"]
+  }
+]
